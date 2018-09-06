@@ -1,3 +1,5 @@
+> **DEPRECATED : Les documents sont désormais hébergés sur le repository**
+
 > Page de centralisation des documents et informations de requirements
 ***
 # Analyses
