@@ -9,3 +9,10 @@ Les productions finales et le code source seront hébergés sur ce répertoire G
 # Autres liens utiles
 
 * [GitHub du projet utilisant GeoNodes](https://github.com/RaedFehri/Together4Water)
+
+# Questions à Protos
+
+* Peut-on passer le repository en public avec les documents internes de protos ?
+* Comment se déroule la réalisation d'un budget, comment différencier budget et comptabilité, comment est-ce utilisé, qui s'est sert ? proposition : une page par budget pour le gérer séparément avec un dashboard pour les référencer
+* Quel est l'utilisation d'une fontaine, comment se passe la prise d'eau et le paiement ?
+* Est-il envisageable d'avoir des données sur le débit dans les différentes parties du réseau ?
