@@ -4,7 +4,10 @@ Les productions finales et le code source seront hébergés sur ce répertoire G
 
 # Liens vers les documents
 * [Dossier Google Drive](https://drive.google.com/drive/folders/1HU9d8R5oVrQDcu7tlsfqnmcv59XUWEKg?usp=sharing)
+* [Notes de réunion](https://github.com/AdrienHalletUCL/HaitiWater/tree/master/documents/meetings)
+* [Documents envoyés par le client](https://github.com/AdrienHalletUCL/HaitiWater/tree/master/documents/input)
 * [Requirements](https://github.com/AdrienHalletUCL/HaitiWater/wiki/Requirements)
+* [Design](https://github.com/AdrienHalletUCL/HaitiWater/tree/master/documents/design)
 
 # Autres liens utiles
 
