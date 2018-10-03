@@ -8,9 +8,9 @@ Les productions finales et le code source seront hébergés sur ce répertoire G
 * [Documents envoyés par le client](https://github.com/AdrienHalletUCL/HaitiWater/tree/master/documents/input)
 * [Requirements](https://github.com/AdrienHalletUCL/HaitiWater/wiki/Requirements)
 * [Design](https://github.com/AdrienHalletUCL/HaitiWater/tree/master/documents/design)
+* [Schéma DB](https://drive.google.com/file/d/1g62LiuyY5ywBPdc47Ewj8ATx1eOMgEgE/view?usp=sharing)
 
 # Autres liens utiles
 
 * [GitHub du projet utilisant GeoNodes](https://github.com/RaedFehri/Together4Water)
-
 
