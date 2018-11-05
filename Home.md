@@ -10,6 +10,7 @@ Les productions finales et le code source seront hébergés sur ce répertoire G
 * [Design](https://github.com/AdrienHalletUCL/HaitiWater/tree/master/documents/design)
 * [Schéma DB](https://drive.google.com/file/d/1g62LiuyY5ywBPdc47Ewj8ATx1eOMgEgE/view?usp=sharing)
 * [Diagrammes d'activité](https://drive.google.com/file/d/1l40QgCSbrMBIx56f9ko4R6WdobQVrQps/view?fbclid=IwAR3KGyUKuY7_YhSS6LjagYCiVrsqD9h8kGvPrrVzRBgRRCRQpsWerS_SH5g)
+* [Documentation](https://haitiwater.readthedocs.io/fr/latest/index.html)
 
 # Autres liens utiles
 
