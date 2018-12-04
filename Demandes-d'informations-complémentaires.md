@@ -1,8 +1,7 @@
-# Questions à poser à Protos
+# Questions à poser à Protos / Haïti
 
-* Peut-on passer le repository en public avec les documents internes de protos ?
-* Est-il envisageable d'avoir des données sur le débit dans les différentes parties du réseau ?
-* Au niveau des langues, quelle est la capacité en anglais des contacts à Haïti ? Où peut on mettre de l'anglais (code, commits, doc, …) ?
+* Dans le rapport mensuel on peut entrer le nombre d'heures/jours d'activité du service. Doit-on permettre une entrée individuelle par fontaine/kiosque/prise ?
+* Dans la table des éléments du réseau, peut-on modifier l'état d'une fontaine ou cela ne doit-il se faire que par un ticket de support ?
 
 ***
 * Comment se déroule la réalisation d'un budget, comment différencier budget et comptabilité, comment est-ce utilisé, qui s'est sert ? proposition : une page par budget pour le gérer séparément avec un dashboard pour les référencer.
