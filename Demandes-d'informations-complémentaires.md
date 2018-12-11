@@ -2,6 +2,7 @@
 
 * Dans le rapport mensuel on peut entrer le nombre d'heures/jours d'activité du service. Doit-on permettre une entrée individuelle par fontaine/kiosque/prise ?
 * Dans la table des éléments du réseau, peut-on modifier l'état d'une fontaine ou cela ne doit-il se faire que par un ticket de support ?
+* Que peut voir un utilisateur hors-ligne ? (la page de connexion uniquement, ou autre ?)
 
 ***
 * Comment se déroule la réalisation d'un budget, comment différencier budget et comptabilité, comment est-ce utilisé, qui s'est sert ? proposition : une page par budget pour le gérer séparément avec un dashboard pour les référencer.
